@@ -1,0 +1,23 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node.js
+frontend/node_modules/
+
+# Next.js
+frontend/.next/
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Build folders
+dist/
+build/
+
+# Database
+*.db
